@@ -69,3 +69,5 @@ mysql -h <host> -u root -p expense < seed/load-users.sql
 ## Versioning
 
 Students deploy tags, never `main`. `session-01` is the uninstrumented baseline.
+
+## End.
